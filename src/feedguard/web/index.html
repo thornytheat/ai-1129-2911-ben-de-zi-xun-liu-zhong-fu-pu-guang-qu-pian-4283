@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>本地资讯流重复与曝光去偏</title>
+<link rel="stylesheet" href="/static/desk.css">
+<script defer src="/static/desk.js"></script>
+</head>
+<body><div class="desk">
+  <aside class="rail">
+    <a href="/" class="brand">LOCAL / EDITION</a>
+    <nav id="module-links" aria-label="业务模块"><button type="button" data-stage="0">地区版面</button>
+<button type="button" data-stage="1">事件聚类</button>
+<button type="button" data-stage="2">区域供给</button>
+<button type="button" data-stage="3">曝光校正</button>
+<button type="button" data-stage="4">多样性排位</button>
+<button type="button" data-stage="5">回放评估</button></nav>
+  </aside>
+  <div class="work">
+    <header class="mast">
+      <div><p class="eyebrow">资讯流推荐策略运营</p><h1>本地资讯流重复与曝光去偏</h1></div>
+      <form id="form" class="controls">
+        <label>业务场景<select id="scenario" disabled></select></label>
+        <button id="run" type="submit" disabled>执行回放</button>
+        <a id="download" download hidden>导出证据</a>
+      </form>
+    </header>
+    <main class="content"><section class="panel secondary" aria-labelledby="trace-title">
+  <h2 id="trace-title">曝光阶段</h2>
+  <ol class="trace-list" id="trace-list"></ol>
+</section>
+<dl class="kpis" id="metrics" aria-label="阶段指标"></dl>
+<section class="panel primary" aria-labelledby="stage-title">
+  <header><h2 id="stage-title">回放结果</h2><p id="stage-summary" class="stage-summary"></p></header>
+  <div id="records"></div>
+</section></main>
+    <footer class="statusbar">
+      <strong role="status" id="status">正在读取业务场景</strong>
+      <span id="case-name"></span><span id="run-id"></span><a href="/docs">接口文档</a>
+    </footer>
+  </div>
+</div></body>
+</html>

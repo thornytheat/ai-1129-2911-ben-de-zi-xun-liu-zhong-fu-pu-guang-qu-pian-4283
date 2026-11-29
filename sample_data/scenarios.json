@@ -1,0 +1,598 @@
+{
+  "queries": [
+    {
+      "id": "baseline",
+      "label": "南桥早班 · 五条资讯",
+      "surface": "早报首页",
+      "district": "南桥",
+      "asof": 300,
+      "k": 5,
+      "exclude": [],
+      "priority": [
+        "民生",
+        "交通"
+      ],
+      "cooldown": 120
+    },
+    {
+      "id": "exception",
+      "label": "远郊频道 · 无仍有效资讯",
+      "surface": "远郊首页",
+      "district": "远郊",
+      "asof": 900,
+      "k": 4,
+      "exclude": [],
+      "priority": [
+        "民生"
+      ],
+      "cooldown": 100
+    },
+    {
+      "id": "history",
+      "label": "南桥早班 · 回避已收录三组",
+      "surface": "早报首页",
+      "district": "南桥",
+      "asof": 300,
+      "k": 4,
+      "exclude": [
+        "G01",
+        "G03",
+        "G05"
+      ],
+      "priority": [
+        "健康",
+        "文化"
+      ],
+      "cooldown": 90
+    }
+  ],
+  "articles": [
+    {
+      "id": "G01",
+      "title": "南桥夜班公交延长",
+      "district": "南桥",
+      "topic": "交通",
+      "publisher": "城运发布",
+      "tokens": [
+        "公交",
+        "夜班",
+        "延时",
+        "南桥"
+      ],
+      "live": 210,
+      "expire": 610,
+      "wire": "T12"
+    },
+    {
+      "id": "G02",
+      "title": "南桥夜间末班车延至凌晨",
+      "district": "南桥",
+      "topic": "交通",
+      "publisher": "街区日报",
+      "tokens": [
+        "公交",
+        "夜班",
+        "延时",
+        "末班车"
+      ],
+      "live": 225,
+      "expire": 620,
+      "wire": "T12"
+    },
+    {
+      "id": "G03",
+      "title": "社区医院周末儿科开放",
+      "district": "南桥",
+      "topic": "健康",
+      "publisher": "医服通告",
+      "tokens": [
+        "医院",
+        "儿科",
+        "挂号",
+        "周末"
+      ],
+      "live": 220,
+      "expire": 720,
+      "wire": ""
+    },
+    {
+      "id": "G04",
+      "title": "河堤修复临时改道示意",
+      "district": "南桥",
+      "topic": "交通",
+      "publisher": "街区日报",
+      "tokens": [
+        "河堤",
+        "施工",
+        "改道",
+        "绕行"
+      ],
+      "live": 245,
+      "expire": 640,
+      "wire": ""
+    },
+    {
+      "id": "G05",
+      "title": "西城旧站改造阅读室开馆",
+      "district": "全市",
+      "topic": "文化",
+      "publisher": "城运发布",
+      "tokens": [
+        "书房",
+        "旧站",
+        "读书",
+        "开放"
+      ],
+      "live": 180,
+      "expire": 720,
+      "wire": ""
+    },
+    {
+      "id": "G06",
+      "title": "南桥居民免费换表安排",
+      "district": "南桥",
+      "topic": "民生",
+      "publisher": "南桥周刊",
+      "tokens": [
+        "水表",
+        "上门",
+        "名单",
+        "换表"
+      ],
+      "live": 228,
+      "expire": 670,
+      "wire": ""
+    },
+    {
+      "id": "G07",
+      "title": "北岸公园露天集市",
+      "district": "北岸",
+      "topic": "文化",
+      "publisher": "南桥周刊",
+      "tokens": [
+        "集市",
+        "北岸",
+        "公园",
+        "露营"
+      ],
+      "live": 130,
+      "expire": 700,
+      "wire": ""
+    },
+    {
+      "id": "G08",
+      "title": "强降雨停课预案",
+      "district": "全市",
+      "topic": "民生",
+      "publisher": "应急通报",
+      "tokens": [
+        "暴雨",
+        "应急",
+        "停课",
+        "学校"
+      ],
+      "live": 220,
+      "expire": 580,
+      "wire": ""
+    },
+    {
+      "id": "G09",
+      "title": "南桥图书馆开馆",
+      "district": "南桥",
+      "topic": "文化",
+      "publisher": "街区日报",
+      "tokens": [
+        "书房",
+        "图书馆",
+        "开馆",
+        "开放"
+      ],
+      "live": 311,
+      "expire": 700,
+      "wire": ""
+    },
+    {
+      "id": "G10",
+      "title": "南桥水质异常已解除",
+      "district": "南桥",
+      "topic": "民生",
+      "publisher": "应急通报",
+      "tokens": [
+        "水质",
+        "恢复",
+        "供水",
+        "民生"
+      ],
+      "live": 120,
+      "expire": 300,
+      "wire": ""
+    },
+    {
+      "id": "G11",
+      "title": "夜雨社区便民菜场启用",
+      "district": "南桥",
+      "topic": "民生",
+      "publisher": "南桥周刊",
+      "tokens": [
+        "菜市场",
+        "社区",
+        "开放",
+        "摊位"
+      ],
+      "live": 195,
+      "expire": 610,
+      "wire": ""
+    },
+    {
+      "id": "G12",
+      "title": "全市气象讲座",
+      "district": "全市",
+      "topic": "文化",
+      "publisher": "区域快报",
+      "tokens": [
+        "气象",
+        "科学",
+        "课程",
+        "报告"
+      ],
+      "live": 150,
+      "expire": 650,
+      "wire": ""
+    }
+  ],
+  "events": [
+    {
+      "id": "G01-V1",
+      "article": "G01",
+      "minute": 265,
+      "position": 1,
+      "clicked": true,
+      "surface": "早报首页"
+    },
+    {
+      "id": "G01-V2",
+      "article": "G01",
+      "minute": 270,
+      "position": 2,
+      "clicked": true,
+      "surface": "早报首页"
+    },
+    {
+      "id": "G01-V3",
+      "article": "G01",
+      "minute": 275,
+      "position": 3,
+      "clicked": false,
+      "surface": "早报首页"
+    },
+    {
+      "id": "G01-V4",
+      "article": "G01",
+      "minute": 280,
+      "position": 4,
+      "clicked": false,
+      "surface": "早报首页"
+    },
+    {
+      "id": "G02-V1",
+      "article": "G02",
+      "minute": 265,
+      "position": 1,
+      "clicked": true,
+      "surface": "早报首页"
+    },
+    {
+      "id": "G02-V2",
+      "article": "G02",
+      "minute": 270,
+      "position": 2,
+      "clicked": false,
+      "surface": "早报首页"
+    },
+    {
+      "id": "G02-V3",
+      "article": "G02",
+      "minute": 275,
+      "position": 3,
+      "clicked": false,
+      "surface": "早报首页"
+    },
+    {
+      "id": "G02-V4",
+      "article": "G02",
+      "minute": 280,
+      "position": 4,
+      "clicked": false,
+      "surface": "早报首页"
+    },
+    {
+      "id": "G03-V1",
+      "article": "G03",
+      "minute": 265,
+      "position": 1,
+      "clicked": false,
+      "surface": "早报首页"
+    },
+    {
+      "id": "G03-V2",
+      "article": "G03",
+      "minute": 270,
+      "position": 2,
+      "clicked": false,
+      "surface": "早报首页"
+    },
+    {
+      "id": "G03-V3",
+      "article": "G03",
+      "minute": 275,
+      "position": 3,
+      "clicked": true,
+      "surface": "早报首页"
+    },
+    {
+      "id": "G03-V4",
+      "article": "G03",
+      "minute": 280,
+      "position": 4,
+      "clicked": true,
+      "surface": "早报首页"
+    },
+    {
+      "id": "G04-V1",
+      "article": "G04",
+      "minute": 265,
+      "position": 1,
+      "clicked": false,
+      "surface": "早报首页"
+    },
+    {
+      "id": "G04-V2",
+      "article": "G04",
+      "minute": 270,
+      "position": 2,
+      "clicked": true,
+      "surface": "早报首页"
+    },
+    {
+      "id": "G04-V3",
+      "article": "G04",
+      "minute": 275,
+      "position": 3,
+      "clicked": false,
+      "surface": "早报首页"
+    },
+    {
+      "id": "G04-V4",
+      "article": "G04",
+      "minute": 280,
+      "position": 4,
+      "clicked": false,
+      "surface": "早报首页"
+    },
+    {
+      "id": "G05-V1",
+      "article": "G05",
+      "minute": 265,
+      "position": 1,
+      "clicked": false,
+      "surface": "早报首页"
+    },
+    {
+      "id": "G05-V2",
+      "article": "G05",
+      "minute": 270,
+      "position": 2,
+      "clicked": false,
+      "surface": "早报首页"
+    },
+    {
+      "id": "G05-V3",
+      "article": "G05",
+      "minute": 275,
+      "position": 3,
+      "clicked": true,
+      "surface": "早报首页"
+    },
+    {
+      "id": "G05-V4",
+      "article": "G05",
+      "minute": 280,
+      "position": 4,
+      "clicked": true,
+      "surface": "早报首页"
+    },
+    {
+      "id": "G06-V1",
+      "article": "G06",
+      "minute": 265,
+      "position": 1,
+      "clicked": false,
+      "surface": "早报首页"
+    },
+    {
+      "id": "G06-V2",
+      "article": "G06",
+      "minute": 270,
+      "position": 2,
+      "clicked": true,
+      "surface": "早报首页"
+    },
+    {
+      "id": "G06-V3",
+      "article": "G06",
+      "minute": 275,
+      "position": 3,
+      "clicked": true,
+      "surface": "早报首页"
+    },
+    {
+      "id": "G06-V4",
+      "article": "G06",
+      "minute": 280,
+      "position": 4,
+      "clicked": true,
+      "surface": "早报首页"
+    },
+    {
+      "id": "G08-V1",
+      "article": "G08",
+      "minute": 265,
+      "position": 1,
+      "clicked": true,
+      "surface": "早报首页"
+    },
+    {
+      "id": "G08-V2",
+      "article": "G08",
+      "minute": 270,
+      "position": 2,
+      "clicked": true,
+      "surface": "早报首页"
+    },
+    {
+      "id": "G08-V3",
+      "article": "G08",
+      "minute": 275,
+      "position": 3,
+      "clicked": true,
+      "surface": "早报首页"
+    },
+    {
+      "id": "G08-V4",
+      "article": "G08",
+      "minute": 280,
+      "position": 4,
+      "clicked": false,
+      "surface": "早报首页"
+    },
+    {
+      "id": "G11-V1",
+      "article": "G11",
+      "minute": 265,
+      "position": 1,
+      "clicked": true,
+      "surface": "早报首页"
+    },
+    {
+      "id": "G11-V2",
+      "article": "G11",
+      "minute": 270,
+      "position": 2,
+      "clicked": false,
+      "surface": "早报首页"
+    },
+    {
+      "id": "G11-V3",
+      "article": "G11",
+      "minute": 275,
+      "position": 3,
+      "clicked": true,
+      "surface": "早报首页"
+    },
+    {
+      "id": "G11-V4",
+      "article": "G11",
+      "minute": 280,
+      "position": 4,
+      "clicked": false,
+      "surface": "早报首页"
+    },
+    {
+      "id": "G12-V1",
+      "article": "G12",
+      "minute": 265,
+      "position": 1,
+      "clicked": false,
+      "surface": "早报首页"
+    },
+    {
+      "id": "G12-V2",
+      "article": "G12",
+      "minute": 270,
+      "position": 2,
+      "clicked": false,
+      "surface": "早报首页"
+    },
+    {
+      "id": "G12-V3",
+      "article": "G12",
+      "minute": 275,
+      "position": 3,
+      "clicked": false,
+      "surface": "早报首页"
+    },
+    {
+      "id": "G12-V4",
+      "article": "G12",
+      "minute": 280,
+      "position": 4,
+      "clicked": false,
+      "surface": "早报首页"
+    },
+    {
+      "id": "future",
+      "article": "G12",
+      "minute": 305,
+      "position": 4,
+      "clicked": true,
+      "surface": "早报首页"
+    }
+  ],
+  "position_rates": {
+    "1": 1.0,
+    "2": 0.67,
+    "3": 0.44,
+    "4": 0.28,
+    "5": 0.14
+  },
+  "judgments": [
+    {
+      "article": "G01",
+      "surface": "早报首页",
+      "valid": 288,
+      "grade": 2
+    },
+    {
+      "article": "G03",
+      "surface": "早报首页",
+      "valid": 288,
+      "grade": 3
+    },
+    {
+      "article": "G04",
+      "surface": "早报首页",
+      "valid": 288,
+      "grade": 1
+    },
+    {
+      "article": "G05",
+      "surface": "早报首页",
+      "valid": 288,
+      "grade": 1
+    },
+    {
+      "article": "G06",
+      "surface": "早报首页",
+      "valid": 288,
+      "grade": 2
+    },
+    {
+      "article": "G08",
+      "surface": "早报首页",
+      "valid": 288,
+      "grade": 3
+    },
+    {
+      "article": "G11",
+      "surface": "早报首页",
+      "valid": 288,
+      "grade": 2
+    },
+    {
+      "article": "G12",
+      "surface": "早报首页",
+      "valid": 288,
+      "grade": 0
+    }
+  ]
+}
